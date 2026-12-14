@@ -6,7 +6,7 @@ charset-normalizer==3.5.3
 coverage==7.17.5
 coverage-badge==1.1.2
 dill==0.4.1
-Django==5.2.19
+Django==5.2.20
 django-bleach==3.1.0
 django-csv-export-view==2.0.1
 django-guardian==3.5.2
